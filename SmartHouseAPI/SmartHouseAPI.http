@@ -1,0 +1,6 @@
+@SmartHouseAPI_HostAddress = http://localhost:5241
+
+GET {{SmartHouseAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
